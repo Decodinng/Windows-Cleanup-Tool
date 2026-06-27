@@ -1,0 +1,39 @@
+# ===== Arquivos sensiveis / locais (NUNCA subir) =====
+*.env
+.env*
+*.secret
+*.secrets
+secrets.*
+credentials*
+*.pem
+*.key
+*.pfx
+*.ppk
+config.local.*
+*.local
+
+# Relatorios/saidas que o script possa gerar
+*.log
+relatorio*.txt
+relatorio*.csv
+saida*.txt
+output/
+
+# ===== Windows =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.tmp
+*.temp
+
+# ===== Editores / IDEs =====
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
+
+# ===== Sistema operacional (caso edite em outros) =====
+.DS_Store
